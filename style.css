@@ -98,13 +98,13 @@ img {
 @keyframes changeBackground/*My signature visual*/
 {
     0%, 30%{
-        background-image: url("img1\ \(1\).jpg");
+        background-image: url("img1 (1).jpg");
     }
     35%, 65%{
-                background-image: url("img1\ \(12\).jpg");     
+                background-image: url("img1 (12).jpg");     
     }
     70%, 100%{
-                        background-image: url("img1\ \(14\).jpg");     
+                        background-image: url("img1 (14).jpg");     
     }
 }
 .hero h1,

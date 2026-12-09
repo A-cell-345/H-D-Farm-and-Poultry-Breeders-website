@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H&amp;D Farm | Contact and Orders</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="H and D Farm home">
+            <span class="brand-mark">H&amp;D</span>
+            <span>FARM</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="poultry.html">Poultry</a>
+            <a href="piggery.html">Piggery</a>
+            <a href="contact.html" aria-current="page">Contact &amp; Orders</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Contact H&amp;D Farm</h1>
+            <p>We are based in Nabulago, Uganda.</p>
+        </section>
+
+        <section class="section contact-layout about-contact ">
+            <div class="about-owner" >
+                <h2>About the owner</h2>
+            <img src="Images/img1 (22).jpeg"
+            alt="owner of H&amp;D Farm and Poultry Breeders">
+            <h3>KAGIMU HERBERT</h3>
+            <p>H&amp;D Farm and Poultry Breeders is owned by Kagimu Herbert, a passionate 
+            farmer with a strong interest in poultry and piggery farming.</p>          
+            <p><strong>Mission</strong> - To produce and supply high quality products.</p>
+            <p><strong>Vision</strong> - To become one of the leading and most trusted suppliers of quality poultry and piggery products.</p>
+             <p class="eyebrow">We would like to hear from you</p>
+            <h4>Get in touch</h4>
+                <p>Call or WhatsApp us to ask about broilers, piglets, mature pigs,
+                   eggs and other farm products.</p>
+
+                
+                <p><strong>Phone:</strong>
+                    <a href="tel:+256703352621">256703352621</a>
+                </p>
+                <p><strong>WhatsApp:</strong>
+                    <a href="https://wa.me/256703352621">Chat with H&D Farm</a>
+                </p>
+                <p><strong>Location:</strong> Nabulago, Uganda</p>
+            </div>
+
+            <div class="form-panel">
+                <h2>Send an enquiry on WhatsApp</h2>
+                <p>Complete the form. Your message will be prepared in WhatsApp for you to send.</p>
+
+                 <form id="enquiry-form">
+                    <label for="customer-name">Your name</label>
+                    <input id="customer-name" name="customerName"
+                           type="text" autocomplete="name" required>
+
+                    <label for="customer-phone">Your phone number</label>
+                    <input id="customer-phone" name="customerPhone"
+                           type="tel" autocomplete="tel" required>
+
+                    <label for="product">Product you are interested in</label>
+                    <select id="product" name="product" required>
+                        <!--my first signature interactive feacture-->
+                        <option value="">Choose a product</option>
+                        <option>Broilers</option>
+                        <option>Piglets</option>
+                        <option>Mature pigs</option>
+                        <option>Eggs</option>
+                        <option>Other farm products</option>
+                    </select>
+
+                    <label for="quantity">Quantity (optional)</label>
+                    <input id="quantity" name="quantity" type="number" min="1">
+
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="5"
+                              placeholder="Write your enquiry here..." required></textarea>
+
+                    <button class="button" type="submit">Continue to WhatsApp</button>
+                    <p id="form-feedback" class="form-feedback" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+     <footer class="site-footer">
+    <p><strong>H&amp;D Farm and Poultry Breeders</strong> - Nabulago, Masaka</p>
+    <p>Developed by: MUKISA ABRAHAM JUNIOR</p>
+        <p>Registration Number: 2026-B221-32868</p>
+        <p>Copyright &copy; 2026 H&D Farm</p>
+ </footer>
+    <script src="script.js"></script>
+ </body>
+</html>

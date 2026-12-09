@@ -1,0 +1,295 @@
+/* Shared design rules for all four H&D Farm pages. */
+* {
+     box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    color: #26352a;
+    background: #f7f5ed;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 6%;
+    background: #03062d;
+    color: white;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-mark {
+    padding: 8px;
+    border: 2px solid #e4c77b;
+    border-radius: 50%;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 12px;
+    border-radius: 5px;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    background: #28a745;
+}
+
+.hero, .page-banner {
+    padding: 90px 8%;
+    color: white;
+    text-align: center;
+    background: linear-gradient(120deg, #155724);
+    height: 550px;
+    position: relative;
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    animation: changeBackground 15s infinite;
+}
+.hero-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;    
+}
+.hero-btn{
+    display: inline-block;
+    padding: 12px 25px;
+    background: green;
+    color: rgb(24, 65, 15);
+    text-decoration: none;
+    border-radius: 5px;
+
+}
+@keyframes changeBackground/*My signature visual*/
+{
+    0%, 30%{
+        background-image: url("Images/img1\ \(1\).jpg");
+    }
+    35%, 65%{
+                background-image: url("Images/img1\ \(12\).jpg");     
+    }
+    70%, 100%{
+                        background-image: url("Images/img1\ \(14\).jpg");     
+    }
+}
+.hero h1,
+.page-banner h1 {
+    margin: 8px 0;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.eyebrow {
+    color: #e4c77b;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 6%;
+}
+
+.intro {
+    max-width: 850px;
+    text-align: center;
+}
+
+.feature-grid,
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.feature-grid > h2 {
+    grid-column: 1 / -1;
+}
+
+.feature-card,
+.product-card,
+.form-panel {
+    overflow: hidden;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card img,
+.product-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content a {
+    color: #f3f9fa;
+    font-weight: bold;
+}
+
+.callout {
+    margin-bottom: 35px;
+    text-align: center;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 7px;
+    padding: 12px 20px;
+    background: #155724;
+    color: #f8f9fa ;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #28a745;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: start;
+}
+.about-contact{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 40px;
+    align-items: start;
+}
+.about-owner{
+    background: #f3f9fa;
+    padding: 25px;
+    border-radius: 10px;
+}
+.about-owner h2, .contact-form h2{
+    color: #155724;
+}
+.about-owner p{
+    line-height: 1.7;
+    color: #03062d;
+}
+.about-owner img{
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.c0ntact-form{
+    padding: 25px;
+    background: #f8f9fa;
+    border: 1px solid #1e40af;
+    border-radius: 10px;
+}
+
+
+.form-panel {
+    padding: 24px;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b9c4b8;
+    border-radius: 6px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-feedback {
+    min-height: 1.5em;
+}
+
+.site-footer {
+    padding: 25px 6%;
+    text-align: center;
+    color: white;
+    background: #03062d;
+}
+
+/* Adjusts the layout for narrow phone screens. */
+@media (max-width: 650px) {
+    .site-header {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        justify-content: center;
+    }
+
+    .main-nav a {
+        padding: 8px;
+    }
+
+    .feature-grid,
+    .product-grid,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero,
+    .page-banner {
+        padding: 65px 6%;
+    }
+    .about-contact{
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+}

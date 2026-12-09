@@ -1,4 +1,4 @@
-const farmWhatsAppNumber = "256703352621";
+const farmWhatsAppNumber = "256775337606";
 
 const enquiryForm = document.getElementById("enquiry-form");
 
